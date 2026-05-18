@@ -185,6 +185,7 @@ Test-time RL-VLA adapts behavior during deployment through lightweight updates, 
 | [Hume](https://arxiv.org/abs/2505.21432) | 2025.5 | CVPR26[🔗](https://github.com/hume-vla/hume)/ | ✓(MT) | ✓(MT) | Hume | Flow | S | Value Guidance | Test-time | MF | [🔗](https://github.com/hume-vla/hume) |
 | [DSRL](https://arxiv.org/abs/2506.15799) | 2025.6 | CoRL25[🔗](https://diffusion-steering.github.io/) | ✓(MT) | ✓(MT) | DP / π₀ | Diffusion / Flow | S | Diffusion Steering | Test-time | MF |  [🔗](https://diffusion-steering.github.io/) |
 | [VLA-Reasoner](https://arxiv.org/abs/2509.22643) | 2025.9 | ICRA26[🔗](https://vla-reasoner.github.io/) | ✓(ST) | ✓(ST) | OpenVLA / SpatialVLA / π₀-Fast | AR / Diffusion | D | MCTS | Test-time | MB |  [🔗](https://vla-reasoner.github.io/) |
+| [RoVer](https://arxiv.org/abs/2510.10975)  | 2025.10 | - | ✓(MT) | ✓(MT) | OpenVLA / π₀ / GR00T-N1.5 | AR / Flow | D | PRM Verifier | Test-time | MF | -  |
 | [VLAPS](https://arxiv.org/abs/2508.12211) | 2025.11 | CoRL25 Workshop[🔗](https://openreview.net/forum?id=XB3NCAheab) | ✓(ST) | ✗ | Octo | Diffusion | S | MCTS | Test-time | MB | [🔗](https://github.com/cyrusneary/vlaps) |
 | [VLA-Pilot](https://arxiv.org/pdf/2511.14178) | 2025.11 | - | ✗ | ✓(ST) | DiVLA / RDT | AR / Diffusion | D | Value GuidanceT | Test-time | MB(MLLM) | [🔗](https://rip4kobe.github.io/vla-pilot/) |
 | [TACO](https://arxiv.org/pdf/2512.02834) | 2025.12 | - | ✓ | ✓(ST) |  π₀ / OpenVLA et al. | Flow | S | CNF estimation | Test-time | MF | [🔗](https://vla-anti-exploration.github.io/) |
