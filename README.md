@@ -234,6 +234,7 @@ Different VLA architectures require distinct RL optimization strategies based on
 ### Frameworks & Tools
 - [RLinf](https://github.com/RLinf/RLinf) - Infrastructure for online RL fine-tuning of VLAs
 - [RLinfv0.2](https://rlinf.readthedocs.io/en/latest/rst_source/examples/realworld.html) - Infrastructure for real world RL
+- [VeRL-Omni](https://github.com/verl-project/verl-omni) - Multimodal RL training framework for diffusion and omni-modality models [[Docs](https://verl-omni.readthedocs.io/en/latest/index.html)]
 
 
 ## 🤝 Contributing
