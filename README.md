@@ -234,6 +234,7 @@ Different VLA architectures require distinct RL optimization strategies based on
 ### Frameworks & Tools
 - [RLinf](https://github.com/RLinf/RLinf) - Infrastructure for online RL fine-tuning of VLAs
 - [RLinfv0.2](https://rlinf.readthedocs.io/en/latest/rst_source/examples/realworld.html) - Infrastructure for real world RL
+- [unitree-r1-7a-hand-eye-calibration](https://github.com/zbrteamo/unitree-r1-7a-hand-eye-calibration) - Zero-dependency fail-closed preflight auditor for UniCalib hand-eye extrinsic calibration and teleimager camera pipelines on Unitree manipulation platforms (MIT)
 
 
 ## 🤝 Contributing
