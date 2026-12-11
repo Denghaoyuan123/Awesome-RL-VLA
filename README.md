@@ -196,6 +196,7 @@ Test-time RL-VLA adapts behavior during deployment through lightweight updates, 
 **Note**: The 🔗 symbol in the Project column indicates papers with available project pages, GitHub repositories, or demo websites.
 ## 🔗 Useful Resources
 
+- [EmbodiedCN](https://embodiedcn.com/) - Free, source-verified directory of 628 humanoid robot models, 250 manufacturers, 826 configurations, spec comparisons, and developer SDK resources (also in [French — Entropy Robot](https://entropyrobot.com/) and [Spanish — LookForBot](https://lookforbot.com/)).
 ### 🎯 RL-VLA Action Optimization
 
 Different VLA architectures require distinct RL optimization strategies based on their action generation mechanisms:
